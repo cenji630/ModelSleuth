@@ -8,11 +8,11 @@
 
 Fingerprint LLM APIs from a small set of answers.
 
-[![Try online](https://img.shields.io/badge/Try_it_free-modelsleuth.site-3168f6)](https://modelsleuth.site)
+[![Free online detection](https://img.shields.io/badge/Free_online_detection-modelsleuth.site-3168f6)](https://modelsleuth.site)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-22c55e)](LICENSE)
 
-[Try online](https://modelsleuth.site) · [Documentation](docs/README.md) · [Method](docs/method.md) · [Community](#build-it-together) · [中文](README.md)
+[Documentation](docs/README.md) · [Method](docs/method.md) · [Community](#build-it-together) · [中文](README.md)
 
 </div>
 
@@ -20,7 +20,9 @@ Fingerprint LLM APIs from a small set of answers.
 
 ## Overview
 
-ModelSleuth compares selection and ranking preferences to fingerprint LLM APIs and investigate model substitution. **[Try it free at modelsleuth.site](https://modelsleuth.site)**: bring your API key and run a 10-probe comparison, with no installation or reference collection. API requests consume your own credit.
+ModelSleuth fingerprints LLM APIs through selection and ranking preferences. It combines evidence across probes to compare candidate models and help investigate model substitution and misleading API labels.
+
+**[Free online detection · modelsleuth.site](https://modelsleuth.site)**: bring your API key and run a 10-probe comparison, with no installation or reference collection. The detection service is free; API requests consume your own credit.
 
 Collection, training, detection, evaluation, and calibration code are open source. The website's production probes and reference bank remain private to reduce probe recognition, hardcoded responses, and selective routing. This repository includes one example probe and supports building your own extensible suite.
 
@@ -67,7 +69,7 @@ Detection compares enrolled candidates. Unseen models are also assigned to exist
 
 ## Build it together
 
-Help cover more models, design better probes, and validate results across providers. Trusted reference sampling, repeated checks, and code contributions are welcome.
+Help cover more models, explore more discriminative probes, and validate detection across providers and reasoning settings. Contributions can include trusted model sampling, repeated checks, difficult cases, probe design, API integrations, statistical methods, and documentation. Share the models and use cases you would like supported next, and help improve the probe library, reference fingerprints, and detection tools.
 
 **QQ group: 1083047421.** Scan the code or search the group number to join.
 

@@ -8,11 +8,11 @@
 
 用少量回答提取模型指纹，识别 LLM API 背后的模型。
 
-[![在线检测](https://img.shields.io/badge/在线免费检测-modelsleuth.site-3168f6)](https://modelsleuth.site)
+[![免费在线检测](https://img.shields.io/badge/免费在线检测-modelsleuth.site-3168f6)](https://modelsleuth.site)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-22c55e)](LICENSE)
 
-[在线检测](https://modelsleuth.site) · [使用文档](docs/README.md) · [方法原理](docs/method.md) · [共建计划](#共建计划) · [English](README.en.md)
+[使用文档](docs/README.md) · [方法原理](docs/method.md) · [共建计划](#共建计划) · [English](README.en.md)
 
 </div>
 
@@ -20,7 +20,9 @@
 
 ## 简介
 
-ModelSleuth 是大模型指纹识别工具，通过选择与排序题的回答偏好，比对模型行为，辅助发现中转站模型替换与 API 注水。**[modelsleuth.site](https://modelsleuth.site) 免费在线检测**：自带 API Key，10 道题即可发起一次比对，无需安装或建库；API 调用消耗自己的额度。
+ModelSleuth 是大模型指纹识别与 LLM API 检测工具，通过选择与排序题的回答偏好提取行为指纹，联合多题证据比对候选模型，辅助发现中转站模型替换、假模型与 API 注水。
+
+**[免费在线检测 · modelsleuth.site](https://modelsleuth.site)**：自带 API Key，10 道题即可发起一次模型比对，无需安装或自行建库。检测服务免费，API 调用消耗自己的额度。
 
 采集、建库、检测、评估与校准代码开源。在线站点的正式题库和参考指纹保持私有，减少题目被识别、硬编码或针对性路由的机会；仓库提供一道例题，支持自由扩展自己的题库。
 
@@ -40,10 +42,10 @@ ModelSleuth 是大模型指纹识别工具，通过选择与排序题的回答�
 
 需要 Python 3.10+。在仓库根目录安装并运行离线演示：
 
-~~~bash
+```bash
 python -m pip install -e .
 sleuth demo --suite examples/suite.json --output-dir artifacts/demo
-~~~
+```
 
 运行合成数据演示，查看建库、评估和校准产物。仓库附一道格式例题；正式检测请准备自己的题库和模型参考。
 
@@ -51,7 +53,7 @@ sleuth demo --suite examples/suite.json --output-dir artifacts/demo
 
 准备题库和 API 配置，分别采集至少两个可信模型：
 
-~~~bash
+```bash
 export MODEL_API_KEY='YOUR_API_KEY'
 
 sleuth collect --suite private/suite.json --config private/model-a.json --name model-a --repeats 8 --output-dir artifacts/refs
@@ -59,21 +61,21 @@ sleuth collect --suite private/suite.json --config private/model-b.json --name m
 
 sleuth train --suite private/suite.json --refs 'artifacts/refs/*.json' --output artifacts/bank.json
 sleuth detect --bank artifacts/bank.json --config private/target.json --output-dir artifacts/check-01
-~~~
+```
 
 API 模板位于 [examples](examples)，统一使用 medium 推理。配置方法、参数兼容性和完整操作步骤见 [使用指南](docs/workflow.md)。按自己的识别需求设计题库、采集参考并建立模型库。
 
 ## 文档
 
-| 文档 | 内容 |
-| --- | --- |
-| [使用指南](docs/workflow.md) | 采集、续采、建库、检测与评估 |
-| [API 配置](docs/api.md) | 接口、认证、推理参数与流式响应 |
-| [数据格式](docs/data.md) | 题目、答案提取与输出文件 |
-| [统计方法](docs/method.md) | 指纹拟合与多题汇总 |
-| [概率校准](docs/calibration.md) | 嵌套留出、温度拟合与验证 |
-| [常见问题](docs/troubleshooting.md) | 失败重试与恢复 |
-| [开发指南](docs/development.md) | Python 接口、测试与构建 |
+| 文档                                | 内容                           |
+| ----------------------------------- | ------------------------------ |
+| [使用指南](docs/workflow.md)        | 采集、续采、建库、检测与评估   |
+| [API 配置](docs/api.md)             | 接口、认证、推理参数与流式响应 |
+| [数据格式](docs/data.md)            | 题目、答案提取与输出文件       |
+| [统计方法](docs/method.md)          | 指纹拟合与多题汇总             |
+| [概率校准](docs/calibration.md)     | 嵌套留出、温度拟合与验证       |
+| [常见问题](docs/troubleshooting.md) | 失败重试与恢复                 |
+| [开发指南](docs/development.md)     | Python 接口、测试与构建        |
 
 ## 结果说明
 
@@ -81,7 +83,7 @@ API 模板位于 [examples](examples)，统一使用 medium 推理。配置方�
 
 ## 共建计划
 
-一起收录更多模型、设计更好的题目，验证不同渠道的检测效果。欢迎提供可信采样支持、反馈复测结果，或参与代码改进。
+我们希望和大家一起收录更多模型、探索更有区分度的题目，持续验证不同渠道与推理设置下的检测效果，让模型指纹检测更准确、更实用。欢迎提供可信模型的采样支持、反馈复测结果与难分案例，或参与题目设计、接口适配、统计方法和文档改进。也欢迎提出希望优先支持的模型与使用场景，一起完善题库、参考指纹和检测工具。
 
 **QQ 交流群：1083047421** · 扫码或搜索群号加入。
 
