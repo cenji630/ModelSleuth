@@ -1,22 +1,28 @@
+<div align="center">
+
+<img src="docs/assets/logo.png" alt="ModelSleuth 模型照妖镜" width="112" height="112" />
+
 # ModelSleuth · 模型照妖镜
 
-**接口说它是谁，让回答自己作证。**
+**你的 API，真的是你选择的模型吗？**
 
-通过模型回答识别 LLM API 的实际响应来源。用可信接口建立指纹库，再用少量选择与排序题检测目标接口，一次返回全库候选的匹配概率分布。
+用少量回答提取模型指纹，识别 LLM API 背后的模型。
 
-**题库自由扩展，题型丰富多样，少量回答提取模型指纹。**
+[![在线检测](https://img.shields.io/badge/在线免费检测-modelsleuth.site-3168f6)](https://modelsleuth.site)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-22c55e)](LICENSE)
 
-[在线免费检测](https://modelsleuth.site) · [English](README.en.md) · [使用文档](docs/README.md) · [加入共建](#共建计划)
+[在线检测](https://modelsleuth.site) · [使用文档](docs/README.md) · [方法原理](docs/method.md) · [共建计划](#共建计划) · [English](README.en.md)
 
-## 先试一次，让模型回答
+</div>
 
-**[modelsleuth.site →](https://modelsleuth.site)**
+---
 
-不用安装、不用自己建库，填入 API 地址和 Key，选择模型即可开始。通过 10 道题的回答指纹，与已收录模型逐一比对，实时查看检测进度，看看接口背后的行为是否与标称模型相符。也可以按中转站地址查看社区自愿公开的检测记录。
+## 简介
 
-网站免费提供检测服务；调用你的 API 会消耗该 Key 的额度，提交前可查看费用估算。
+ModelSleuth 是大模型指纹识别工具，通过选择与排序题的回答偏好，比对模型行为，辅助发现中转站模型替换与 API 注水。**[modelsleuth.site](https://modelsleuth.site) 免费在线检测**：自带 API Key，10 道题即可发起一次比对，无需安装或建库；API 调用消耗自己的额度。
 
-**方法开放，检测题目保密。** 本仓库开放采集、答案提取、建库、检测、评估和校准代码，并提供一道格式例题。在线站点使用的正式题库和参考指纹保持私有，减少题目被提前收集、硬编码答案或识别后选择性路由的机会。目标接口仍能看到收到的请求，私有题库不能完全杜绝针对检测的规避。
+采集、建库、检测、评估与校准代码开源。在线站点的正式题库和参考指纹保持私有，减少题目被识别、硬编码或针对性路由的机会；仓库提供一道例题，支持自由扩展自己的题库。
 
 ## 特性
 
@@ -75,21 +81,13 @@ API 模板位于 [examples](examples)，统一使用 medium 推理。配置方�
 
 ## 共建计划
 
-**让更多模型有指纹，让每一次检测更有依据。**
+一起收录更多模型、设计更好的题目，验证不同渠道的检测效果。欢迎提供可信采样支持、反馈复测结果，或参与代码改进。
 
-我们希望和大家一起扩充模型覆盖、探索更有区分度的题型，并持续验证真实调用环境下的效果。你可以参与：
+**QQ 交流群：1083047421** · 扫码或搜索群号加入，详情见 [共建页面](https://modelsleuth.site/about#community)。
 
-- **扩充参考**：提供可信官方来源的采样支持，帮助收录更多模型与版本。
-- **独立验证**：反馈复测结果、容易混淆的模型，以及不同渠道和推理设置下的变化。
-- **改进题目与工具**：一起研究区分信号、概率校准、API 兼容性和使用体验。
+<img src="docs/assets/qq-group.jpg" alt="ModelSleuth 项目交流群二维码，QQ群号 1083047421" width="260" />
 
-欢迎使用者、开发者和模型爱好者加入 **ModelSleuth 项目交流群**，交流检测结果、提出建议，或参与参考采集。私有题目与原始参考通过维护者协调，反馈时请隐去 API Key 等凭证。
-
-**QQ 群：1083047421** · 扫码加入，或在 QQ 中搜索群号。
-
-<img src="docs/assets/qq-group.jpg" alt="ModelSleuth 项目交流群二维码，QQ群号 1083047421" width="320" />
-
-也可以前往 [网站共建区域](https://modelsleuth.site/about#community) 查看入口。喜欢这个项目，欢迎点一个 **Star**，让更多人找到它。
+觉得有用，欢迎点个 **Star**，让更多人找到模型照妖镜。
 
 ## 致谢
 

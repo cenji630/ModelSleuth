@@ -1,22 +1,28 @@
+<div align="center">
+
+<img src="docs/assets/logo.png" alt="ModelSleuth" width="112" height="112" />
+
 # ModelSleuth
 
-**Let the answers speak for the model.**
+**Is your API really serving the model you chose?**
 
-Identify LLM API responses through behavioral fingerprints. Collect references from trusted endpoints, then compare a target using a small set of selection and ranking probes. Get a probability distribution across your entire candidate bank in one run.
+Fingerprint LLM APIs from a small set of answers.
 
-**An open-ended probe library. Diverse probe types. Model fingerprints from a few answers.**
+[![Try online](https://img.shields.io/badge/Try_it_free-modelsleuth.site-3168f6)](https://modelsleuth.site)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-MIT-22c55e)](LICENSE)
 
-[Try it online](https://modelsleuth.site) · [中文](README.md) · [Documentation](docs/README.md) · [Community](#build-it-together)
+[Try online](https://modelsleuth.site) · [Documentation](docs/README.md) · [Method](docs/method.md) · [Community](#build-it-together) · [中文](README.md)
 
-## Try ModelSleuth online
+</div>
 
-**[modelsleuth.site →](https://modelsleuth.site)**
+---
 
-No installation or reference collection needed. Enter your API endpoint and key, choose a model, and compare its answers across 10 probes against the enrolled reference bank. Follow progress live, check whether the behavior matches the advertised model, and explore community detection records by endpoint address.
+## Overview
 
-The website is free to use. Requests consume your own API credit; review the estimated cost before submitting.
+ModelSleuth compares selection and ranking preferences to fingerprint LLM APIs and investigate model substitution. **[Try it free at modelsleuth.site](https://modelsleuth.site)**: bring your API key and run a 10-probe comparison, with no installation or reference collection. API requests consume your own credit.
 
-**Open methods, private detection probes.** This repository includes collection, answer extraction, training, detection, evaluation, and calibration code, plus one example probe. The website's production probes and reference fingerprints remain private to reduce advance probe harvesting, hardcoded responses, and selective routing. An endpoint can still inspect incoming requests; keeping probes private does not eliminate evasion.
+Collection, training, detection, evaluation, and calibration code are open source. The website's production probes and reference bank remain private to reduce probe recognition, hardcoded responses, and selective routing. This repository includes one example probe and supports building your own extensible suite.
 
 ## Features
 
@@ -61,21 +67,13 @@ Detection compares enrolled candidates. Unseen models are also assigned to exist
 
 ## Build it together
 
-**More model coverage. Better evidence for every detection.**
+Help cover more models, design better probes, and validate results across providers. Trusted reference sampling, repeated checks, and code contributions are welcome.
 
-Help us expand the reference bank, explore more informative probes, and validate behavior across real API environments:
+**QQ group: 1083047421.** Scan the code or search the group number. Visit the [community page](https://modelsleuth.site/about#community) for more.
 
-- **Expand references:** support sampling from trusted official sources to cover more models and versions.
-- **Validate independently:** share repeated checks, difficult model pairs, and differences across providers or reasoning settings.
-- **Improve probes and tooling:** contribute ideas for distinguishing signals, probability calibration, API compatibility, and usability.
+<img src="docs/assets/qq-group.jpg" alt="ModelSleuth project QQ group QR code, group number 1083047421" width="260" />
 
-Users, developers, and model enthusiasts are welcome in the **ModelSleuth project QQ group**. Discuss results, suggest improvements, or coordinate reference collection with the maintainers. Keep API keys and other credentials out of feedback; coordinate private probes and raw references directly with maintainers.
-
-**QQ group: 1083047421.** Scan the code or search the group number in QQ.
-
-<img src="docs/assets/qq-group.jpg" alt="ModelSleuth project QQ group QR code, group number 1083047421" width="320" />
-
-You can also visit the [website's community section](https://modelsleuth.site/about#community). If you find ModelSleuth useful, give it a **Star** to help others discover it.
+Find it useful? Give ModelSleuth a **Star** to help others discover it.
 
 ## Acknowledgments
 
