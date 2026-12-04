@@ -87,10 +87,10 @@ Find it useful? Give ModelSleuth a **Star** to help others discover it.
 
 ## Star History
 
-<a href="https://www.star-history.com/#Xinkai-Ma/ModelSleuth&Date">
+<a href="https://www.star-history.com/#cenji630/ModelSleuth&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date&amp;theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" />
-    <img alt="ModelSleuth Star History" src="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" width="800" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cenji630/ModelSleuth&amp;type=date&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cenji630/ModelSleuth&amp;type=date" />
+    <img alt="ModelSleuth Star History" src="https://api.star-history.com/chart?repos=cenji630/ModelSleuth&amp;type=date" width="800" />
   </picture>
 </a>
