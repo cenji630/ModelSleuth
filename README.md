@@ -83,7 +83,7 @@ API 模板位于 [examples](examples)，统一使用 medium 推理。配置方�
 
 一起收录更多模型、设计更好的题目，验证不同渠道的检测效果。欢迎提供可信采样支持、反馈复测结果，或参与代码改进。
 
-**QQ 交流群：1083047421** · 扫码或搜索群号加入，详情见 [共建页面](https://modelsleuth.site/about#community)。
+**QQ 交流群：1083047421** · 扫码或搜索群号加入。
 
 <img src="docs/assets/qq-group.jpg" alt="ModelSleuth 项目交流群二维码，QQ群号 1083047421" width="260" />
 
@@ -96,3 +96,13 @@ API 模板位于 [examples](examples)，统一使用 medium 推理。配置方�
 ## 许可
 
 [MIT](LICENSE) · [贡献指南](CONTRIBUTING.md)
+
+## Star 趋势
+
+<a href="https://www.star-history.com/#Xinkai-Ma/ModelSleuth&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" />
+    <img alt="ModelSleuth Star History" src="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" width="800" />
+  </picture>
+</a>

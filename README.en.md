@@ -69,7 +69,7 @@ Detection compares enrolled candidates. Unseen models are also assigned to exist
 
 Help cover more models, design better probes, and validate results across providers. Trusted reference sampling, repeated checks, and code contributions are welcome.
 
-**QQ group: 1083047421.** Scan the code or search the group number. Visit the [community page](https://modelsleuth.site/about#community) for more.
+**QQ group: 1083047421.** Scan the code or search the group number to join.
 
 <img src="docs/assets/qq-group.jpg" alt="ModelSleuth project QQ group QR code, group number 1083047421" width="260" />
 
@@ -82,3 +82,13 @@ Find it useful? Give ModelSleuth a **Star** to help others discover it.
 ## License
 
 [MIT](LICENSE) · [Contributing](CONTRIBUTING.md)
+
+## Star History
+
+<a href="https://www.star-history.com/#Xinkai-Ma/ModelSleuth&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" />
+    <img alt="ModelSleuth Star History" src="https://api.star-history.com/chart?repos=Xinkai-Ma/ModelSleuth&amp;type=date" width="800" />
+  </picture>
+</a>
