@@ -1,0 +1,14 @@
+{
+  "protocol": "gemini",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/YOUR_MODEL_ID:streamGenerateContent?alt=sse",
+  "model": "YOUR_MODEL_ID",
+  "api_key_env": "GEMINI_API_KEY",
+  "stream": true,
+  "params": {
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "MEDIUM"
+      }
+    }
+  }
+}

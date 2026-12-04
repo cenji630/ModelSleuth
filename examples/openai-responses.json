@@ -1,0 +1,12 @@
+{
+  "protocol": "openai-responses",
+  "endpoint": "https://api.example.com/v1/responses",
+  "model": "YOUR_MODEL_ID",
+  "api_key_env": "MODEL_API_KEY",
+  "stream": true,
+  "params": {
+    "reasoning": {
+      "effort": "medium"
+    }
+  }
+}

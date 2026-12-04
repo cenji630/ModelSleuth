@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "model-sleuth-kit"
+version = "0.1.0"
+description = "Output-only model fingerprinting: collect, train, detect, evaluate and calibrate with your own private probes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["httpx>=0.27,<1", "numpy>=1.24,<3", "scipy>=1.10,<2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.8,<1", "build>=1.2,<2"]
+
+[project.scripts]
+sleuth = "model_fingerprint.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/model_fingerprint"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/examples", "/docs", "/README.md", "/README.en.md", "/LICENSE", "/CONTRIBUTING.md", "/pyproject.toml", "/.github", "/.gitignore"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

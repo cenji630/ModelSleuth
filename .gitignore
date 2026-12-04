@@ -1,0 +1,18 @@
+# Private probes, refs, fitted banks, outputs, logs and credentials belong here.
+/private/
+/artifacts/
+*.jsonl
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store

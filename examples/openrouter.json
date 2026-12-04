@@ -1,0 +1,18 @@
+{
+  "protocol": "openai-chat",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "model": "YOUR_MODEL_ID",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "stream": true,
+  "params": {
+    "provider": {
+      "only": [
+        "YOUR_PROVIDER_ID"
+      ],
+      "allow_fallbacks": false
+    },
+    "reasoning": {
+      "effort": "medium"
+    }
+  }
+}
