@@ -18,7 +18,7 @@ Fingerprint LLM APIs from a small set of answers.
 
 ---
 
-https://github.com/user-attachments/assets/24f38bcb-5190-4be8-a391-b013c2060791
+https://github.com/user-attachments/assets/22eae703-0969-4221-9e0c-c470a6032046
 
 ## Overview
 
