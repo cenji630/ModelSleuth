@@ -18,6 +18,8 @@ Fingerprint LLM APIs from a small set of answers.
 
 ---
 
+https://github.com/user-attachments/assets/8ef55cd4-0da2-4726-bc8d-8bdaf7abd8af
+
 ## Overview
 
 ModelSleuth fingerprints LLM APIs through selection and ranking preferences. It combines evidence across probes to compare candidate models and help investigate model substitution and misleading API labels.

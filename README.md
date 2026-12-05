@@ -18,6 +18,8 @@
 
 ---
 
+https://github.com/user-attachments/assets/8ef55cd4-0da2-4726-bc8d-8bdaf7abd8af
+
 ## 简介
 
 ModelSleuth 是大模型指纹识别与 LLM API 检测工具，通过选择与排序题的回答偏好提取行为指纹，联合多题证据比对候选模型，辅助发现中转站模型替换、假模型与 API 注水。
